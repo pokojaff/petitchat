@@ -1,7 +1,7 @@
 const czech = {
-  title: "Krvebijec | Arkádová plavba lidským tělem",
+  title: "Bionaut | Arkádová plavba lidským tělem",
   description: "Propluj lidským tělem v malé ponorce. Vyzkoušej nekonečnou Volnou plavbu zdarma nebo si odemkni 20 krátkých misí. Informace o hře a podpora.",
-  brand: "Krvebijec",
+  brand: "Bionaut",
   navigation: "Hlavní navigace",
   languages: "Jazyk stránky",
   gameLink: "O hře",
@@ -29,9 +29,9 @@ const czech = {
 };
 
 const german = {
-  title: "Bloodmarine | Arcade-Action im menschlichen Körper",
-  description: "Steuere ein kleines U-Boot durch den menschlichen Körper. Probiere die kostenlose Freie Fahrt aus oder schalte 20 kurze Missionen frei. Infos und Support zu Bloodmarine.",
-  brand: "Bloodmarine",
+  title: "Bionaut | Arcade-Action im menschlichen Körper",
+  description: "Steuere ein kleines U-Boot durch den menschlichen Körper. Probiere die kostenlose Freie Fahrt aus oder schalte 20 kurze Missionen frei. Infos und Support zu Bionaut.",
+  brand: "Bionaut",
   navigation: "Hauptnavigation",
   languages: "Seitensprache",
   gameLink: "Das Spiel",
@@ -59,9 +59,9 @@ const german = {
 };
 
 const spanish = {
-  title: "Bloodmarine | Acción arcade dentro del cuerpo humano",
-  description: "Pilota un pequeño submarino por el cuerpo humano. Prueba gratis la Travesía libre sin límite de tiempo o desbloquea 20 misiones cortas. Información y ayuda de Bloodmarine.",
-  brand: "Bloodmarine",
+  title: "Bionaut | Acción arcade dentro del cuerpo humano",
+  description: "Pilota un pequeño submarino por el cuerpo humano. Prueba gratis la Travesía libre sin límite de tiempo o desbloquea 20 misiones cortas. Información y ayuda de Bionaut.",
+  brand: "Bionaut",
   navigation: "Navegación principal",
   languages: "Idioma de la página",
   gameLink: "El juego",
