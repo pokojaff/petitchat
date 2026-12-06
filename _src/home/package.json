@@ -1,0 +1,11 @@
+{
+  "name": "petitchat-home",
+  "private": true,
+  "description": "Source of the animations on petitchat.cz (index-new.html). Builds assets/home.js.",
+  "scripts": {
+    "build": "esbuild src/main.js --bundle --minify --format=iife --target=es2020 --outfile=../../assets/home.js"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}
