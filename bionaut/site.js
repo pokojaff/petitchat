@@ -26,6 +26,7 @@ const czech = {
   restoreQuestion: "Jak obnovím nákup?",
   restoreAnswer: "Na úvodní obrazovce hry klepni na zámeček a potom na Obnovit nákup. Použij stejný účet App Storu, se kterým jsi mise koupil.",
   backToTop: "Zpět nahoru",
+  privacyLink: "Zásady ochrany soukromí",
 };
 
 const german = {
@@ -56,6 +57,7 @@ const german = {
   restoreQuestion: "Wie stelle ich meinen Kauf wieder her?",
   restoreAnswer: "Tippe auf dem Startbildschirm des Spiels auf das Schloss und dann auf „Kauf wiederherstellen“. Verwende denselben App-Store-Account wie beim Kauf der Missionen.",
   backToTop: "Nach oben",
+  privacyLink: "Datenschutzerklärung",
 };
 
 const spanish = {
@@ -86,6 +88,38 @@ const spanish = {
   restoreQuestion: "¿Cómo restauro mi compra?",
   restoreAnswer: "En la pantalla de inicio del juego, toca el candado y luego «Restaurar compra». Usa la misma cuenta del App Store con la que compraste las misiones.",
   backToTop: "Volver arriba",
+  privacyLink: "Política de privacidad",
+};
+
+const slovak = {
+  title: "Bionaut | Arkádová plavba ľudským telom",
+  description: "Preplávaj ľudským telom v malej ponorke. Vyskúšaj nekonečnú Voľnú plavbu zadarmo alebo si odomkni 20 krátkych misií. Informácie o hre a podpora.",
+  brand: "Bionaut",
+  navigation: "Hlavná navigácia",
+  languages: "Jazyk stránky",
+  gameLink: "O hre",
+  supportLink: "Podpora",
+  heroLabel: "Arkádová hra pre iPhone",
+  tagline: "Malá ponorka. Celé telo na preskúmanie.",
+  intro: "Bojuj s patogénmi a preplávaj cievami, ktoré pulzujú s každým úderom srdca.",
+  heroAction: "Objav hru",
+  pause: "Pozastaviť animáciu",
+  play: "Spustiť animáciu",
+  gameTitle: "Dva spôsoby, ako vyplávať",
+  cruiseLabel: "Zadarmo",
+  cruiseTitle: "Voľná plavba",
+  cruiseDescription: "Plávaš bez časového limitu. Čím dlhšie vydržíš, tým je plavba náročnejšia. Vráť sa na palubu a prekonaj svoj rekord.",
+  campaignLabel: "Jednorazový nákup v aplikácii",
+  campaignTitle: "20 krátkych misií",
+  campaignDescription: "Zlikviduj patogény vo vencovitých tepnách, zoškrab cholesterolové nánosy zo steny cievy a uvoľni cestu krvinkám. Máš pár minút? Na jednu misiu to stačí.",
+  supportTitle: "Potrebuješ pomoc?",
+  supportDescription: "Napíš nám, čo sa stalo. Pripíš model iPhonu a verziu iOS.",
+  purchaseQuestion: "Čo získam nákupom v aplikácii?",
+  purchaseAnswer: "Jedným nákupom odomkneš všetkých 20 misií kampane. Voľná plavba je zadarmo.",
+  restoreQuestion: "Ako obnovím nákup?",
+  restoreAnswer: "Na úvodnej obrazovke hry ťukni na zámok a potom na Obnoviť nákup. Použi rovnaký účet App Store, s ktorým si misie kúpil.",
+  backToTop: "Späť hore",
+  privacyLink: "Zásady ochrany súkromia",
 };
 
 const english = Object.fromEntries([...document.querySelectorAll("[data-copy], [data-label]")].map((element) => [
@@ -97,7 +131,7 @@ english.title = document.title;
 english.description = description.content;
 english.play = "Resume animation";
 
-const translations = { en: english, cs: czech, de: german, es: spanish };
+const translations = { en: english, cs: czech, de: german, es: spanish, sk: slovak };
 const motionButton = document.querySelector(".motion-control");
 const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 const languageSelect = document.querySelector(".languages select");
