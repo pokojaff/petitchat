@@ -153,6 +153,37 @@ const polish = {
   privacyLink: "Polityka prywatności",
 };
 
+const russian = {
+  title: "Bionaut | Аркадное путешествие по организму человека",
+  description: "Управляй маленькой подлодкой внутри человеческого тела. Играй бесплатно в режиме «Свободное плавание» без ограничения по времени или открой 20 коротких миссий. Информация об игре и поддержка.",
+  brand: "Bionaut",
+  navigation: "Основная навигация",
+  languages: "Язык страницы",
+  gameLink: "Об игре",
+  supportLink: "Помощь",
+  heroLabel: "Аркадная игра для iPhone",
+  tagline: "Маленькая подлодка. Целый организм для исследований.",
+  intro: "Борись с патогенами и веди подлодку по сосудам, которые пульсируют в такт сердцу.",
+  heroAction: "Подробнее об игре",
+  pause: "Приостановить анимацию",
+  play: "Продолжить анимацию",
+  gameTitle: "Два способа погрузиться",
+  cruiseLabel: "Бесплатно",
+  cruiseTitle: "Свободное плавание",
+  cruiseDescription: "Время не ограничено. Чем дольше ты держишься, тем сложнее становится плыть. Ныряй снова и побей свой рекорд.",
+  campaignLabel: "Разовая покупка в приложении",
+  campaignTitle: "20 коротких миссий",
+  campaignDescription: "Борись с патогенами в коронарных артериях, счищай отложения холестерина со стенки сосуда и освобождай путь для клеток крови. На одну миссию хватит нескольких минут.",
+  supportTitle: "Нужна помощь?",
+  supportDescription: "Расскажи, что случилось, и укажи модель iPhone и версию iOS.",
+  purchaseQuestion: "Что даёт покупка в приложении?",
+  purchaseAnswer: "Одна покупка открывает все 20 миссий кампании. В режиме «Свободное плавание» можно играть бесплатно.",
+  restoreQuestion: "Как восстановить покупку?",
+  restoreAnswer: "На главном экране игры нажми на значок замка, а затем на «Восстановить покупку». Войди в ту же учётную запись App Store, с которой были куплены миссии.",
+  backToTop: "Наверх",
+  privacyLink: "Политика конфиденциальности",
+};
+
 const slovak = {
   title: "Bionaut | Arkádová plavba ľudským telom",
   description: "Preplávaj ľudským telom v malej ponorke. Vyskúšaj nekonečnú Voľnú plavbu zadarmo alebo si odomkni 20 krátkych misií. Informácie o hre a podpora.",
@@ -182,6 +213,37 @@ const slovak = {
   restoreAnswer: "Na úvodnej obrazovke hry ťukni na zámok a potom na Obnoviť nákup. Použi rovnaký účet App Store, s ktorým si misie kúpil.",
   backToTop: "Späť hore",
   privacyLink: "Zásady ochrany súkromia",
+};
+
+const simplifiedChinese = {
+  title: "Bionaut｜人体内的街机冒险",
+  description: "驾驶一艘小潜艇穿梭于人体。免费体验不限时的自由航行，或解锁 20 个短任务。查看游戏介绍与帮助。",
+  brand: "Bionaut",
+  navigation: "主导航",
+  languages: "页面语言",
+  gameLink: "游戏介绍",
+  supportLink: "帮助",
+  heroLabel: "iPhone 街机游戏",
+  tagline: "驾驶小潜艇，探索整个人体。",
+  intro: "对抗病原体，驾驶潜艇穿过随心跳搏动的血管。",
+  heroAction: "了解游戏",
+  pause: "暂停动画",
+  play: "继续播放动画",
+  gameTitle: "两种玩法",
+  cruiseLabel: "免费游玩",
+  cruiseTitle: "自由航行",
+  cruiseDescription: "没有时间限制。坚持得越久，航行就越难。再次出发，挑战自己的纪录。",
+  campaignLabel: "一次性应用内购买",
+  campaignTitle: "20 个短任务",
+  campaignDescription: "在冠状动脉中对抗病原体，刮掉血管壁上的胆固醇沉积物，为血细胞清出一条通道。几分钟就能玩完一个任务。",
+  supportTitle: "需要帮助？",
+  supportDescription: "请告诉我们遇到了什么问题，并注明你的 iPhone 型号和 iOS 版本。",
+  purchaseQuestion: "应用内购买包含什么？",
+  purchaseAnswer: "购买一次即可解锁全部 20 个战役任务。自由航行模式可以免费游玩。",
+  restoreQuestion: "如何恢复购买？",
+  restoreAnswer: "在游戏主界面轻点锁形图标，再轻点「恢复购买」。请使用购买任务时使用的同一个 App Store 账户。",
+  backToTop: "返回顶部",
+  privacyLink: "隐私政策",
 };
 
 const frenchPrivacy = {
@@ -224,6 +286,46 @@ const polishPrivacy = {
   contactDescription: "Pytania dotyczące tej polityki możesz kierować na adres:",
 };
 
+const russianPrivacy = {
+  ...russian,
+  title: "Политика конфиденциальности | Bionaut",
+  description: "Политика конфиденциальности Bionaut. Игра не собирает, не передаёт, не продаёт и не раскрывает персональные данные.",
+  updatedLabel: "Последнее обновление",
+  updatedDate: "6 декабря 2026 г.",
+  developerLabel: "Разработчик",
+  privacySummary: "Bionaut не собирает, не передаёт, не продаёт и не раскрывает персональные данные. Приложение не требует учётной записи и не использует сервисы рекламы, аналитики или отслеживания.",
+  progressTitle: "Игровой прогресс и настройки",
+  progressDescription: "Bionaut хранит игровой прогресс, настройки и результаты на вашем устройстве. Эти данные нужны для работы игры. Они не отправляются в Petit Chat и не хранятся на наших серверах. Прогресс кампании можно сбросить с помощью соответствующей функции в игре. При удалении приложения локальные данные могут быть удалены, а при восстановлении устройства из резервной копии их можно восстановить.",
+  purchasesTitle: "Покупки в приложении",
+  purchasesDescription: "Необязательные покупки в приложении обрабатывает Apple через App Store и StoreKit. Petit Chat не получает реквизиты вашей платёжной карты или пароль от вашего аккаунта Apple. Apple обрабатывает сведения о транзакциях в соответствии со своей политикой конфиденциальности. Вы можете управлять покупками и восстанавливать их через Apple.",
+  retentionTitle: "Хранение и удаление данных",
+  retentionDescription: "Petit Chat не получает персональные данные и не хранит их на своих серверах, поэтому у нас нет персональных данных для хранения или удаления. Игровой прогресс хранится на устройстве, как описано выше. Сведениями о покупках в App Store управляет Apple.",
+  changesTitle: "Изменения политики конфиденциальности",
+  changesDescription: "Мы можем обновить эту политику, если изменятся правила работы приложения с данными. Актуальная версия будет доступна по этому адресу.",
+  contactTitle: "Контакты",
+  contactDescription: "Если у вас есть вопросы о политике конфиденциальности, напишите нам.",
+};
+
+const simplifiedChinesePrivacy = {
+  ...simplifiedChinese,
+  title: "隐私政策｜Bionaut",
+  description: "Bionaut 的隐私政策。游戏不会收集、传输、出售或分享个人信息。",
+  updatedLabel: "上次更新",
+  updatedDate: "2026 年 12 月 6 日",
+  developerLabel: "开发者",
+  privacySummary: "Bionaut 不会收集、传输、出售或分享个人信息。你无需注册账户即可使用本应用。本应用不使用广告、分析或跟踪服务。",
+  progressTitle: "游戏进度和设置",
+  progressDescription: "Bionaut 将游戏进度、设置和分数保存在你的设备上。这些信息用于运行游戏，不会发送给 Petit Chat，也不会存储在我们的服务器上。你可以通过游戏内的重置功能清除战役进度。卸载应用可能会删除保存在设备上的数据。从设备备份恢复时，这些数据也可能一并恢复。",
+  purchasesTitle: "应用内购买",
+  purchasesDescription: "可选的应用内购买由 Apple 通过 App Store 和 StoreKit 处理。Petit Chat 不会收到你的支付卡信息或 Apple 账户密码。Apple 按照自己的隐私政策处理交易信息。你可以通过 Apple 管理或恢复购买。",
+  retentionTitle: "数据保留和删除",
+  retentionDescription: "Petit Chat 不会接收个人信息，也不会在服务器上存储个人信息，因此我们没有需要保留或删除的个人数据。如上所述，游戏进度保存在你的设备上。App Store 的购买记录由 Apple 管理。",
+  changesTitle: "隐私政策的变更",
+  changesDescription: "如果本应用处理隐私的方式发生变化，我们可能会更新本政策。你可以在此网址查看最新版本。",
+  contactTitle: "联系我们",
+  contactDescription: "如对本政策有任何疑问，请联系我们。",
+};
+
 const english = Object.fromEntries([...document.querySelectorAll("[data-copy], [data-label]")].map((element) => [
   element.dataset.copy || element.dataset.label,
   element.dataset.copy ? element.textContent : element.getAttribute("aria-label"),
@@ -233,9 +335,10 @@ english.title = document.title;
 english.description = description.content;
 english.play = "Resume animation";
 
+const privacyTranslations = { fr: frenchPrivacy, pl: polishPrivacy, ru: russianPrivacy, "zh-Hans": simplifiedChinesePrivacy };
 const translations = document.body.dataset.page === "privacy"
-  ? { en: english, fr: frenchPrivacy, pl: polishPrivacy }
-  : { en: english, cs: czech, de: german, es: spanish, fr: french, pl: polish, sk: slovak };
+  ? { en: english, ...privacyTranslations }
+  : { en: english, cs: czech, de: german, es: spanish, fr: french, pl: polish, ru: russian, sk: slovak, "zh-Hans": simplifiedChinese };
 const motionButton = document.querySelector(".motion-control");
 const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 const languageSelect = document.querySelector(".languages select");
@@ -265,7 +368,7 @@ function setLanguage(nextLanguage) {
   });
   document.querySelectorAll("[data-localized-link]").forEach((link) => {
     const url = new URL(link.href);
-    if (language === "fr" || language === "pl") {
+    if (Object.hasOwn(privacyTranslations, language)) {
       url.searchParams.set("lang", language);
     } else {
       url.searchParams.delete("lang");
