@@ -10,6 +10,7 @@ const czech = {
   tagline: "Malá ponorka. Celé tělo k prozkoumání.",
   intro: "Bojuj s patogeny a proplouvej cévami, které pulzují s každým úderem srdce.",
   heroAction: "Objev hru",
+  appStoreLabel: "Stáhnout Bionaut z App Storu",
   pause: "Pozastavit animaci",
   play: "Spustit animaci",
   gameTitle: "Dva způsoby, jak vyplout",
@@ -41,6 +42,7 @@ const german = {
   tagline: "Ein kleines U-Boot. Ein ganzer Körper zum Entdecken.",
   intro: "Bekämpfe Krankheitserreger und steuere dein U-Boot durch Gefäße, die mit jedem Herzschlag pulsieren.",
   heroAction: "Spiel entdecken",
+  appStoreLabel: "Bionaut im App Store laden",
   pause: "Animation pausieren",
   play: "Animation fortsetzen",
   gameTitle: "Zwei Arten abzutauchen",
@@ -72,6 +74,7 @@ const spanish = {
   tagline: "Un pequeño submarino. Todo un cuerpo por explorar.",
   intro: "Combate los patógenos y pilota tu submarino por vasos sanguíneos que pulsan con cada latido.",
   heroAction: "Descubre el juego",
+  appStoreLabel: "Descargar Bionaut en el App Store",
   pause: "Pausar animación",
   play: "Reanudar animación",
   gameTitle: "Dos formas de sumergirte",
@@ -103,6 +106,7 @@ const french = {
   tagline: "Un petit sous-marin. Tout un corps à explorer.",
   intro: "Combats les agents pathogènes et pilote ton sous-marin dans des vaisseaux qui pulsent au rythme du cœur.",
   heroAction: "Découvrir le jeu",
+  appStoreLabel: "Télécharger Bionaut sur l’App Store",
   pause: "Mettre l’animation en pause",
   play: "Reprendre l’animation",
   gameTitle: "Deux façons de plonger",
@@ -134,6 +138,7 @@ const polish = {
   tagline: "Mała łódź podwodna. Całe ciało do odkrycia.",
   intro: "Walcz z patogenami i steruj łodzią podwodną w naczyniach krwionośnych, które pulsują z każdym uderzeniem serca.",
   heroAction: "Poznaj grę",
+  appStoreLabel: "Pobierz Bionaut z App Store",
   pause: "Wstrzymaj animację",
   play: "Wznów animację",
   gameTitle: "Dwa sposoby na zanurzenie",
@@ -165,6 +170,7 @@ const russian = {
   tagline: "Маленькая подлодка. Целый организм для исследований.",
   intro: "Борись с патогенами и веди подлодку по сосудам, которые пульсируют в такт сердцу.",
   heroAction: "Подробнее об игре",
+  appStoreLabel: "Загрузить Bionaut в App Store",
   pause: "Приостановить анимацию",
   play: "Продолжить анимацию",
   gameTitle: "Два способа погрузиться",
@@ -196,6 +202,7 @@ const slovak = {
   tagline: "Malá ponorka. Celé telo na preskúmanie.",
   intro: "Bojuj s patogénmi a preplávaj cievami, ktoré pulzujú s každým úderom srdca.",
   heroAction: "Objav hru",
+  appStoreLabel: "Stiahnuť Bionaut z App Storu",
   pause: "Pozastaviť animáciu",
   play: "Spustiť animáciu",
   gameTitle: "Dva spôsoby, ako vyplávať",
@@ -227,6 +234,7 @@ const simplifiedChinese = {
   tagline: "驾驶小潜艇，探索整个人体。",
   intro: "对抗病原体，驾驶潜艇穿过随心跳搏动的血管。",
   heroAction: "了解游戏",
+  appStoreLabel: "在 App Store 下载 Bionaut",
   pause: "暂停动画",
   play: "继续播放动画",
   gameTitle: "两种玩法",
@@ -340,6 +348,12 @@ const translations = document.body.dataset.page === "privacy"
   ? { en: english, ...privacyTranslations }
   : { en: english, cs: czech, de: german, es: spanish, fr: french, pl: polish, ru: russian, sk: slovak, "zh-Hans": simplifiedChinese };
 const motionButton = document.querySelector(".motion-control");
+const appStoreBadge = document.querySelector(".app-store-link img");
+const appStoreBadgeLocales = {
+  en: "en-us", cs: "cs-cz", de: "de-de", es: "es-es", fr: "fr-fr",
+  pl: "pl-pl", ru: "ru-ru", sk: "sk-sk", "zh-Hans": "zh-cn",
+};
+if (appStoreBadge) english.appStoreLabel = appStoreBadge.alt;
 const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 const languageSelect = document.querySelector(".languages select");
 let language;
@@ -366,6 +380,12 @@ function setLanguage(nextLanguage) {
   document.querySelectorAll("[data-label]").forEach((element) => {
     element.setAttribute("aria-label", copy[element.dataset.label]);
   });
+  if (appStoreBadge) {
+    appStoreBadge.alt = copy.appStoreLabel;
+    const url = new URL(appStoreBadge.src);
+    url.pathname = `/api/badges/download-on-the-app-store/black/${appStoreBadgeLocales[language]}`;
+    appStoreBadge.src = url.href;
+  }
   document.querySelectorAll("[data-localized-link]").forEach((link) => {
     const url = new URL(link.href);
     if (Object.hasOwn(privacyTranslations, language)) {

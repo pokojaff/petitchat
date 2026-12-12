@@ -68,6 +68,9 @@ h1 {
 }
 .hero-tagline { font-size: clamp(1.38rem, 2.45vw, 2.35rem); font-weight: 800; line-height: 1.13; max-width: 16ch; margin-top: .6em; }
 .hero-description { margin: 1.15rem 0 1.6rem; max-width: 34ch; color: #f7e5d7; font-size: clamp(1rem, 1.4vw, 1.17rem); line-height: 1.65; }
+.hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .875rem 1.25rem; }
+.app-store-link img { display: block; }
+.hero-game-link { color: var(--gold); font-weight: 800; text-underline-offset: .2em; }
 .button { display: inline-flex; min-height: 49px; align-items: center; justify-content: center; padding: .65rem 1.18rem; border-radius: 8px; font-size: 1rem; line-height: 1.3; font-weight: 800; text-decoration: none; }
 .button-primary { color: #20170d; background: #f8c88b; border: 1px solid #ffe4ac; box-shadow: inset 0 1px #fff3d4, 0 5px 18px #12060a55; }
 .button-primary:hover { background: #ffdb9e; }
