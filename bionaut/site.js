@@ -254,6 +254,38 @@ const simplifiedChinese = {
   privacyLink: "隐私政策",
 };
 
+const traditionalChinese = {
+  title: "Bionaut｜人體內的街機冒險",
+  description: "駕駛小潛艇穿梭於人體。免費體驗不限時的自由航行，或解鎖 20 個短任務。查看遊戲介紹與支援資訊。",
+  brand: "Bionaut",
+  navigation: "主要導覽",
+  languages: "網頁語言",
+  gameLink: "遊戲介紹",
+  supportLink: "支援",
+  heroLabel: "iPhone 街機遊戲",
+  tagline: "駕駛小潛艇，探索整個人體。",
+  intro: "對抗病原體，駕駛潛艇穿過隨心跳搏動的血管。",
+  heroAction: "探索遊戲",
+  appStoreLabel: "在 App Store 下載 Bionaut",
+  pause: "暫停動畫",
+  play: "繼續播放動畫",
+  gameTitle: "兩種玩法",
+  cruiseLabel: "免費遊玩",
+  cruiseTitle: "自由航行",
+  cruiseDescription: "沒有時間限制。撐得越久，航行就越困難。再次出發，挑戰自己的紀錄。",
+  campaignLabel: "一次性 App 內購買",
+  campaignTitle: "20 個短任務",
+  campaignDescription: "在冠狀動脈中對抗病原體，刮除血管壁上的膽固醇沉積物，讓血球順利通過。幾分鐘就能完成一項任務。",
+  supportTitle: "需要協助嗎？",
+  supportDescription: "請告訴我們你遇到了什麼問題，並附上 iPhone 機型和 iOS 版本。",
+  purchaseQuestion: "App 內購買包含哪些內容？",
+  purchaseAnswer: "購買一次即可解鎖全部 20 個戰役任務。自由航行模式可以免費遊玩。",
+  restoreQuestion: "如何回復購買項目？",
+  restoreAnswer: "在遊戲主畫面點一下鎖頭圖示，再點一下「回復購買項目」。請使用當初購買任務時所用的 App Store 帳號。",
+  backToTop: "回到頂端",
+  privacyLink: "隱私權政策",
+};
+
 const frenchPrivacy = {
   ...french,
   title: "Politique de confidentialité | Bionaut",
@@ -334,6 +366,26 @@ const simplifiedChinesePrivacy = {
   contactDescription: "如对本政策有任何疑问，请联系我们。",
 };
 
+const traditionalChinesePrivacy = {
+  ...traditionalChinese,
+  title: "隱私權政策｜Bionaut",
+  description: "Bionaut 的隱私權政策。遊戲不會蒐集、傳輸、販售或分享個人資料。",
+  updatedLabel: "最後更新",
+  updatedDate: "2026 年 12 月 6 日",
+  developerLabel: "開發者",
+  privacySummary: "Bionaut 不會蒐集、傳輸、販售或分享個人資料。使用本 App 無須帳號，本 App 也不使用廣告、分析或追蹤服務。",
+  progressTitle: "遊戲進度與設定",
+  progressDescription: "Bionaut 會將遊戲進度、設定和分數儲存在你的裝置上。這些資料用於遊戲運作，不會傳送給 Petit Chat，也不會儲存在我們的伺服器上。你可以透過遊戲內的重置功能重置戰役進度。移除 App 可能會一併刪除儲存在裝置上的資料。從備份回復裝置時，也可能一併回復這些資料。",
+  purchasesTitle: "App 內購買",
+  purchasesDescription: "選購的 App 內購買項目由 Apple 透過 App Store 和 StoreKit 處理。Petit Chat 不會收到你的付款卡資料或 Apple 帳號密碼。Apple 依其隱私權政策處理交易資訊。你可以透過 Apple 管理或回復購買項目。",
+  retentionTitle: "資料保留與刪除",
+  retentionDescription: "Petit Chat 不會接收個人資料，也不會在伺服器上儲存個人資料，因此我們沒有需要保留或刪除的個人資料。如上所述，遊戲進度儲存在你的裝置上。App Store 的購買紀錄由 Apple 管理。",
+  changesTitle: "隱私權政策變更",
+  changesDescription: "如果本 App 的隱私權做法有所變更，我們可能會更新本政策。你可以在這個網址查看最新版本。",
+  contactTitle: "聯絡我們",
+  contactDescription: "如果你對本政策有任何疑問，請聯絡我們。",
+};
+
 const english = Object.fromEntries([...document.querySelectorAll("[data-copy], [data-label]")].map((element) => [
   element.dataset.copy || element.dataset.label,
   element.dataset.copy ? element.textContent : element.getAttribute("aria-label"),
@@ -343,15 +395,21 @@ english.title = document.title;
 english.description = description.content;
 english.play = "Resume animation";
 
-const privacyTranslations = { fr: frenchPrivacy, pl: polishPrivacy, ru: russianPrivacy, "zh-Hans": simplifiedChinesePrivacy };
+const privacyTranslations = {
+  fr: frenchPrivacy, pl: polishPrivacy, ru: russianPrivacy,
+  "zh-Hans": simplifiedChinesePrivacy, "zh-Hant": traditionalChinesePrivacy,
+};
 const translations = document.body.dataset.page === "privacy"
   ? { en: english, ...privacyTranslations }
-  : { en: english, cs: czech, de: german, es: spanish, fr: french, pl: polish, ru: russian, sk: slovak, "zh-Hans": simplifiedChinese };
+  : {
+    en: english, cs: czech, de: german, es: spanish, fr: french, pl: polish, ru: russian, sk: slovak,
+    "zh-Hans": simplifiedChinese, "zh-Hant": traditionalChinese,
+  };
 const motionButton = document.querySelector(".motion-control");
 const appStoreBadge = document.querySelector(".app-store-link img");
 const appStoreBadgeLocales = {
   en: "en-us", cs: "cs-cz", de: "de-de", es: "es-es", fr: "fr-fr",
-  pl: "pl-pl", ru: "ru-ru", sk: "sk-sk", "zh-Hans": "zh-cn",
+  pl: "pl-pl", ru: "ru-ru", sk: "sk-sk", "zh-Hans": "zh-cn", "zh-Hant": "zh-tw",
 };
 if (appStoreBadge) english.appStoreLabel = appStoreBadge.alt;
 const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
